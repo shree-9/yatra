@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+
+
+node_modules/
+.env
+__pycache__/
+venv/
+*.pkl
+*.h5
+*.pt
+*.pth
+dist/
+build/
+
+__pycache__/
+*.pyc
+
+node_modules/
+__pycache__/
+*.pyc
+client/public/tours/
+client/public/landing/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+
+node_modules/
+__pycache__/
+*.pyc
+
+# REMOVE HEAVY MEDIA
+client/public/tours/
+client/public/landing/
+client/public/agra/
+client/public/barsana/
+client/public/gokul/
+client/public/govardhan/
+client/public/mathura/
+client/public/vrindavan/
+
+# Images (optional but recommended)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
